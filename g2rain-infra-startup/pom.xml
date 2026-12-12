@@ -24,7 +24,7 @@
         <dependency>
             <groupId>com.g2rain</groupId>
             <artifactId>g2rain-infra-biz</artifactId>
-            <version>1.0.0</version>
+            <version>${project.version}</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
