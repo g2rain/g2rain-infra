@@ -8,8 +8,8 @@ import com.g2rain.infra.vo.G2rainRaindropVo;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.tags.Tag;
-import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.service.annotation.GetExchange;
 
 import java.util.List;
 
@@ -29,7 +29,7 @@ public interface G2rainRaindropApi {
      * @param selectDto 查询条件 DTO
      * @return 数据列表
      */
-    @GetMapping("/list")
+    @GetExchange("/list")
     @Operation(summary = "查询全局唯一 ID 记录列表", description = "根据查询条件返回全局唯一 ID 管理记录列表")
     Result<List<G2rainRaindropVo>> selectList(G2rainRaindropSelectDto selectDto);
 
@@ -39,7 +39,7 @@ public interface G2rainRaindropApi {
      * @param selectDto 查询条件DTO（包含分页参数）
      * @return 分页数据
      */
-    @GetMapping("/page")
+    @GetExchange("/page")
     @Operation(summary = "分页查询全局唯一 ID 记录列表", description = "分页查询全局唯一 ID 管理记录列表")
     Result<PageData<G2rainRaindropVo>> selectPage(PageSelectListDto<G2rainRaindropSelectDto> selectDto);
 
@@ -52,7 +52,7 @@ public interface G2rainRaindropApi {
      *
      * @return {@link Result} 包含生成的 {@link Long} 类型 ID
      */
-    @GetMapping(value = "snowflake")
+    @GetExchange("/snowflake")
     @Operation(summary = "获取雪花 ID", hidden = true, description = "使用雪花算法分配全局唯一 ID，适用于分布式场景")
     Result<Long> getSnowflakeId();
 
@@ -67,7 +67,7 @@ public interface G2rainRaindropApi {
      * @param bizTag 可选业务标签
      * @return {@link Result} 包含生成的 {@link Long} 类型业务 ID
      */
-    @GetMapping(value = "/business")
+    @GetExchange("/business")
     @Operation(summary = "获取业务 ID", hidden = true, description = "按业务标签分配业务维度 ID，bizTag 为空时使用默认策略")
     Result<Long> getBusinessId(@Parameter(description = "可选业务标签，用于区分业务维度") @RequestParam(value = "bizTag", required = false) String bizTag);
 }

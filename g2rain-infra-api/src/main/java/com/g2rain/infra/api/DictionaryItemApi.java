@@ -10,9 +10,8 @@ import com.g2rain.infra.vo.DictionaryItemTreeVo;
 import com.g2rain.infra.vo.DictionaryItemVo;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
-import org.springframework.web.bind.annotation.GetMapping;
-
 import java.util.List;
+import org.springframework.web.service.annotation.GetExchange;
 
 
 /**
@@ -30,7 +29,7 @@ public interface DictionaryItemApi {
      * @param selectDto 查询条件 DTO
      * @return 数据列表
      */
-    @GetMapping("/list")
+    @GetExchange("/list")
     @Operation(summary = "查询字典明细列表", description = "根据查询条件返回字典明细列表")
     Result<List<DictionaryItemVo>> selectList(DictionaryItemSelectDto selectDto);
 
@@ -40,7 +39,7 @@ public interface DictionaryItemApi {
      * @param selectDto 查询条件DTO（包含分页参数）
      * @return 分页数据
      */
-    @GetMapping("/page")
+    @GetExchange("/page")
     @Operation(summary = "分页查询字典明细列表", description = "分页查询字典明细列表")
     Result<PageData<DictionaryItemVo>> selectPage(PageSelectListDto<DictionaryItemSelectDto> selectDto);
 
@@ -50,7 +49,7 @@ public interface DictionaryItemApi {
      * @param selectDto 查询条件 DTO
      * @return 字典组件明细列表
      */
-    @GetMapping("/localized_options")
+    @GetExchange("/localized_options")
     @Operation(summary = "查询字典组件明细列表", description = "查询字典组件明细列表")
     Result<List<DictionaryItemVo>> selectLocalizedOptions(DictionaryLocalizedSelectDto selectDto);
 
@@ -60,7 +59,7 @@ public interface DictionaryItemApi {
      * @param selectDto 查询条件 DTO
      * @return 字典树形结构
      */
-    @GetMapping("/tree")
+    @GetExchange("/tree")
     @Operation(summary = "分页查询字典明细列表", description = "分页查询字典明细列表")
     Result<List<DictionaryItemTreeVo>> selectTree(DictionaryItemTreeSelectDto selectDto);
 }
