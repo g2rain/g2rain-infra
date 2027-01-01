@@ -321,9 +321,9 @@ values
        (143, null, 'MCP_RESOURCE_TYPE', 'NATIVE', '谷雨原生', '谷雨原生', 0, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
        (144, null, 'MCP_RESOURCE_TYPE', 'EXTENSION', '扩展系统', '扩展系统', 1, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
        (145, null, 'MCP_RESOURCE_TYPE', 'CUSTOMER', '租户系统', '租户系统', 2, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
-       (146, null, 'MODEL_TYPE', 'LLM', '文本生成', '文本生成', 0, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
-       (147, null, 'MODEL_TYPE', 'VECTOR', '向量化', '向量化', 1, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
-       (148, null, 'MODEL_TYPE', 'RERANK', '重排序', '重排序', 2, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
+       (146, null, 'MODEL_TYPE', 'LLM', '大语言模型', '大语言模型', 0, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
+       (147, null, 'MODEL_TYPE', 'VECTOR', '向量模型', '向量模型', 1, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
+       (148, null, 'MODEL_TYPE', 'RERANK', '重排序模型', '重排序模型', 2, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
        (149, null, 'MODEL_PROTOCOL', 'OPENAI', 'OpenAI', 'OpenAI', 0, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
        (150, null, 'MODEL_PROTOCOL', 'ANTHROPIC', 'Anthropic', 'Anthropic', 1, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
        (151, null, 'MODEL_PROTOCOL', 'GEMINI', 'Gemini', 'Gemini', 2, '2026-05-05 15:27:32', '2026-05-05 15:27:32'),
@@ -742,15 +742,15 @@ VALUES
        (349, 'DICTIONARY', 'MODEL_RESOURCE_TYPE', 'zh', 'CN', 'MARKET', '模型广场', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
        (350, 'DICTIONARY', 'MODEL_RESOURCE_TYPE', 'en', 'US', 'MARKET', 'Model Marketplace', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
        (351, 'DICTIONARY', 'MODEL_RESOURCE_TYPE', 'ja', 'JP', 'MARKET', 'モデルマーケット', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (352, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'LLM', '文本生成', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (353, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'LLM', 'LLM', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (354, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'LLM', 'LLM', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (355, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'RERANK', '重排序', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (356, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'RERANK', 'Rerank', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (357, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'RERANK', 'リランク', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (358, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'VECTOR', '向量化', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (359, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'VECTOR', 'Vector', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
-       (360, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'VECTOR', 'ベクトル', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (352, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'LLM', '大语言模型', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (353, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'LLM', 'Large language model', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (354, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'LLM', '大規模言語モデル', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (355, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'RERANK', '重排序模型', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (356, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'RERANK', 'Rerank model', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (357, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'RERANK', 'リランクモデル', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (358, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'VECTOR', '向量模型', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (359, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'VECTOR', 'Embedding model', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
+       (360, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'VECTOR', '埋め込みモデル', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
        (361, 'DICTIONARY', 'ORGAN_RELATION', 'zh', 'CN', 'DIRECT_SUBORDINATE', '直属', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
        (362, 'DICTIONARY', 'ORGAN_RELATION', 'en', 'US', 'DIRECT_SUBORDINATE', 'Direct child organization', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
        (363, 'DICTIONARY', 'ORGAN_RELATION', 'ja', 'JP', 'DIRECT_SUBORDINATE', '直属の子組織', null, '2026-06-04 16:00:00', '2026-06-04 16:00:00'),
@@ -8090,8 +8090,8 @@ VALUES (213, null, 'FILE_SOURCE', 'UPLOAD', '上传', '上传', 0, '2026-12-17 2
        (230, null, 'MEDIA_GENERATION_STATUS', 'GENERATING', '生成中', '生成中', 0, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (231, null, 'MEDIA_GENERATION_STATUS', 'READY', '已完成', '已完成', 1, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (232, null, 'MEDIA_GENERATION_STATUS', 'FAILED', '失败', '失败', 2, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (233, null, 'MODEL_TYPE', 'IMAGE', '图片生成', '图片生成', 3, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (235, null, 'MODEL_TYPE', 'VIDEO', '视频生成', '视频生成', 4, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (233, null, 'MODEL_TYPE', 'IMAGE', '图片生成模型', '图片生成模型', 3, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (235, null, 'MODEL_TYPE', 'VIDEO', '视频生成模型', '视频生成模型', 4, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (236, null, 'MODEL_PROTOCOL', 'ARK', '火山方舟', '火山方舟', 3, '2026-12-17 20:00:00', '2026-12-17 20:00:00');
 
 INSERT INTO `i18n_message` (`id`, `message_usage_code`, `tag`, `language_code`, `region_code`, `message_code`, `message_text`, `extend_field`, `create_time`, `update_time`)
@@ -8149,12 +8149,89 @@ VALUES (7775, 'DICTIONARY', 'FILE_SOURCE', 'zh', 'CN', 'UPLOAD', '上传', null,
        (7831, 'DICTIONARY', 'MEDIA_GENERATION_STATUS', 'zh', 'CN', 'FAILED', '失败', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (7832, 'DICTIONARY', 'MEDIA_GENERATION_STATUS', 'en', 'US', 'FAILED', 'Failed', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (7833, 'DICTIONARY', 'MEDIA_GENERATION_STATUS', 'ja', 'JP', 'FAILED', '失敗', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (7835, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'IMAGE', '图片生成', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (7836, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'IMAGE', 'Image generation', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (7837, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'IMAGE', '画像生成', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (7838, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'VIDEO', '视频生成', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (7839, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'VIDEO', 'Video generation', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
-       (7850, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'VIDEO', '動画生成', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (7835, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'IMAGE', '图片生成模型', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (7836, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'IMAGE', 'Image generation model', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (7837, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'IMAGE', '画像生成モデル', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (7838, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'VIDEO', '视频生成模型', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (7839, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'VIDEO', 'Video generation model', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
+       (7850, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'VIDEO', '動画生成モデル', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (7851, 'DICTIONARY', 'MODEL_PROTOCOL', 'zh', 'CN', 'ARK', '火山方舟', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (7852, 'DICTIONARY', 'MODEL_PROTOCOL', 'en', 'US', 'ARK', 'Volcengine Ark', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00'),
        (7853, 'DICTIONARY', 'MODEL_PROTOCOL', 'ja', 'JP', 'ARK', 'Volcengine Ark', null, '2026-12-17 20:00:00', '2026-12-17 20:00:00');
+
+-- 语音识别：模型类型、千帆协议字典与界面文案
+insert into dictionary_item (`id`, `parent_id`, `usage_code`, `code`, `name`, `description`, `sort_index`, `create_time`, `update_time`)
+VALUES (237, null, 'MODEL_PROTOCOL', 'QIANFAN', '百度千帆', '百度千帆', 4, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (238, null, 'MODEL_TYPE', 'ASR', '语音识别模型', '语音识别模型', 5, '2027-01-01 18:30:00', '2027-01-01 18:30:00');
+
+INSERT INTO `i18n_message` (`id`, `message_usage_code`, `tag`, `language_code`, `region_code`, `message_code`, `message_text`, `extend_field`, `create_time`, `update_time`)
+VALUES (7854, 'DICTIONARY', 'MODEL_PROTOCOL', 'zh', 'CN', 'QIANFAN', '百度千帆', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7855, 'DICTIONARY', 'MODEL_PROTOCOL', 'en', 'US', 'QIANFAN', 'Baidu Qianfan', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7856, 'DICTIONARY', 'MODEL_PROTOCOL', 'ja', 'JP', 'QIANFAN', 'Baidu Qianfan', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7857, 'DICTIONARY', 'MODEL_TYPE', 'zh', 'CN', 'ASR', '语音识别模型', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7858, 'DICTIONARY', 'MODEL_TYPE', 'en', 'US', 'ASR', 'Speech recognition model', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7859, 'DICTIONARY', 'MODEL_TYPE', 'ja', 'JP', 'ASR', '音声認識モデル', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7860, 'ERROR_CODE', NULL, 'zh', 'CN', 'model_nexus.40017', '协议 [{0:protocol}] 不支持语音识别', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7861, 'ERROR_CODE', NULL, 'en', 'US', 'model_nexus.40017', 'Protocol [{0:protocol}] does not support speech recognition', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7862, 'ERROR_CODE', NULL, 'ja', 'JP', 'model_nexus.40017', 'プロトコル [{0:protocol}] は音声認識に対応していません', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7863, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_INPUT', '语音输入', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7864, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_INPUT', 'Voice input', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7865, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_INPUT', '音声入力', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7866, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE', '语音', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7867, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE', 'Voice', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7868, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE', '音声', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7869, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_LISTENING', '正在听，请说话', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7870, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_LISTENING', 'Listening, please speak', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7871, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_LISTENING', '聞いています。お話しください', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7872, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_DONE', '说完了', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7873, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_DONE', 'Done', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7874, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_DONE', '完了', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7875, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_RECOGNIZING', '正在识别…', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7876, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_RECOGNIZING', 'Transcribing…', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7877, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_RECOGNIZING', '認識中…', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7878, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_EMPTY', '没有听清，请再说一次', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7879, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_EMPTY', 'Didn''t catch that, please try again', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7880, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_EMPTY', '聞き取れませんでした。もう一度お話しください', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7881, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_RECOGNIZE_FAIL', '识别失败', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7882, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_RECOGNIZE_FAIL', 'Transcription failed', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7883, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_RECOGNIZE_FAIL', '認識に失敗しました', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7884, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_DENIED', '没有麦克风权限，请在浏览器或手机设置里允许使用麦克风', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7885, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_DENIED', 'Microphone access is blocked. Allow it in your browser or phone settings', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7886, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_DENIED', 'マイクの使用が許可されていません。ブラウザまたは端末の設定で許可してください', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7887, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_NO_DEVICE', '没有找到麦克风', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7888, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_NO_DEVICE', 'No microphone found', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7889, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_NO_DEVICE', 'マイクが見つかりません', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7890, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_UNSUPPORTED', '当前浏览器或网址不支持录音', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7891, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_UNSUPPORTED', 'Recording isn''t supported in this browser or on this address', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7892, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_UNSUPPORTED', 'このブラウザまたはアドレスでは録音できません', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7893, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_FAIL', '录音失败，请重试', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7894, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_FAIL', 'Recording failed, please try again', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7895, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_FAIL', '録音に失敗しました。もう一度お試しください', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7896, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_PLAY', '播放录音', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7897, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_PLAY', 'Play recording', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7898, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_PLAY', '録音を再生', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7899, 'UI_MESSAGE', 'CHAT_SHELL', 'zh', 'CN', 'CS_CHAT_VOICE_EXPIRED', '录音已过期', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7900, 'UI_MESSAGE', 'CHAT_SHELL', 'en', 'US', 'CS_CHAT_VOICE_EXPIRED', 'Recording expired', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00'),
+       (7901, 'UI_MESSAGE', 'CHAT_SHELL', 'ja', 'JP', 'CS_CHAT_VOICE_EXPIRED', '録音の保存期限が切れました', null, '2027-01-01 18:30:00', '2027-01-01 18:30:00');
+
+-- 模型类型名称与原页面一致（已有环境执行本段时更新旧名称）
+UPDATE `dictionary_item` SET `name` = '大语言模型', `description` = '大语言模型' WHERE `usage_code` = 'MODEL_TYPE' AND `code` = 'LLM';
+UPDATE `i18n_message` SET `message_text` = '大语言模型' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'zh' AND `message_code` = 'LLM';
+UPDATE `i18n_message` SET `message_text` = 'Large language model' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'en' AND `message_code` = 'LLM';
+UPDATE `i18n_message` SET `message_text` = '大規模言語モデル' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'ja' AND `message_code` = 'LLM';
+UPDATE `dictionary_item` SET `name` = '向量模型', `description` = '向量模型' WHERE `usage_code` = 'MODEL_TYPE' AND `code` = 'VECTOR';
+UPDATE `i18n_message` SET `message_text` = '向量模型' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'zh' AND `message_code` = 'VECTOR';
+UPDATE `i18n_message` SET `message_text` = 'Embedding model' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'en' AND `message_code` = 'VECTOR';
+UPDATE `i18n_message` SET `message_text` = '埋め込みモデル' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'ja' AND `message_code` = 'VECTOR';
+UPDATE `dictionary_item` SET `name` = '重排序模型', `description` = '重排序模型' WHERE `usage_code` = 'MODEL_TYPE' AND `code` = 'RERANK';
+UPDATE `i18n_message` SET `message_text` = '重排序模型' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'zh' AND `message_code` = 'RERANK';
+UPDATE `i18n_message` SET `message_text` = 'Rerank model' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'en' AND `message_code` = 'RERANK';
+UPDATE `i18n_message` SET `message_text` = 'リランクモデル' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'ja' AND `message_code` = 'RERANK';
+UPDATE `dictionary_item` SET `name` = '图片生成模型', `description` = '图片生成模型' WHERE `usage_code` = 'MODEL_TYPE' AND `code` = 'IMAGE';
+UPDATE `i18n_message` SET `message_text` = '图片生成模型' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'zh' AND `message_code` = 'IMAGE';
+UPDATE `i18n_message` SET `message_text` = 'Image generation model' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'en' AND `message_code` = 'IMAGE';
+UPDATE `i18n_message` SET `message_text` = '画像生成モデル' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'ja' AND `message_code` = 'IMAGE';
+UPDATE `dictionary_item` SET `name` = '视频生成模型', `description` = '视频生成模型' WHERE `usage_code` = 'MODEL_TYPE' AND `code` = 'VIDEO';
+UPDATE `i18n_message` SET `message_text` = '视频生成模型' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'zh' AND `message_code` = 'VIDEO';
+UPDATE `i18n_message` SET `message_text` = 'Video generation model' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'en' AND `message_code` = 'VIDEO';
+UPDATE `i18n_message` SET `message_text` = '動画生成モデル' WHERE `message_usage_code` = 'DICTIONARY' AND `tag` = 'MODEL_TYPE' AND `language_code` = 'ja' AND `message_code` = 'VIDEO';
